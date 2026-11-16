@@ -37,10 +37,6 @@
         ],
         "history": [
           {
-            "week": "2026-08-24",
-            "value": 1157
-          },
-          {
             "week": "2026-08-31",
             "value": 1188
           },
@@ -83,6 +79,10 @@
           {
             "week": "2026-11-09",
             "value": 1395
+          },
+          {
+            "week": "2026-11-16",
+            "value": 1395
           }
         ]
       }
@@ -119,10 +119,6 @@
           }
         ],
         "history": [
-          {
-            "week": "2026-08-24",
-            "value": 1478
-          },
           {
             "week": "2026-08-31",
             "value": 1487
@@ -166,6 +162,10 @@
           {
             "week": "2026-11-09",
             "value": 1763
+          },
+          {
+            "week": "2026-11-16",
+            "value": 1763
           }
         ]
       }
@@ -208,12 +208,12 @@
         "watts": 575
       },
       "price": {
-        "value": 6491,
+        "value": 6292,
         "estimated": false,
         "sources": [
           {
             "url": "https://gpupoet.com/gpu/learn/price/november-2026/nvidia-geforce-rtx-5090",
-            "value": 6491,
+            "value": 6292,
             "sourced_at": "2026-11-01",
             "method": "gpupoet",
             "confidence": "medium"
@@ -227,10 +227,6 @@
           }
         ],
         "history": [
-          {
-            "week": "2026-08-24",
-            "value": 4095
-          },
           {
             "week": "2026-08-31",
             "value": 3763
@@ -274,6 +270,10 @@
           {
             "week": "2026-11-09",
             "value": 6491
+          },
+          {
+            "week": "2026-11-16",
+            "value": 6292
           }
         ]
       }
