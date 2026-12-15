@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "note": "Cron cache of gpupoet GPU prices. catalog.json is the source of truth; this is a log.",
   "prices": {
-    "gpu-rtx3090": 1619,
-    "gpu-rtx3090-ti": 2008,
-    "gpu-rtx5090": 6339
+    "gpu-rtx3090": 1616,
+    "gpu-rtx3090-ti": 2174,
+    "gpu-rtx5090": 6547
   },
   "sources": {
     "gpu-rtx3090": "https://gpupoet.com/gpu/learn/price/december-2026/nvidia-geforce-rtx-3090",
